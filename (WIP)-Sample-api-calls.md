@@ -1,10 +1,10 @@
 # Sample api calls
 
 ### Get current user profile info
-* GET /api/user
+* GET /api/profile
 
 ### Get list of people in authenticated user's care
-* GET /api/user/dependent
+* GET /api/profile/family
 
 ### Get profile info of specific person in care
 * GET /api/user/{id}
@@ -14,11 +14,9 @@
 ### Add or update authenticated user info
 
 * POST /api/user
-* POST body:
+* request payload:
 ```
 {
-  "id": null,
-  "isDependent": false,
   "fullName": "John Doe",
   "phoneNumber": "0722345678",
   "age": 30,
@@ -32,12 +30,11 @@
 }
 ```
 
-### Add person in care
-* POST /api/user
-* POST body:
+### Add family member / person in care
+* POST /api/family
+* request payload:
 ```
 {
-  "isDependent": true,
   "fullName": "Bunica Ana",
   "age": 80,
   "gender": 0,
@@ -47,13 +44,11 @@
 }
 ```
 
-### Update profile info for specific person in care
-* POST /api/user
-* POST body:
+### Update profile info for specific family member/ person in care
+* PUT /api/family/{id}
+* request payload:
 ```
 {
-  "id": 1,  
-  "isDependent": true,
   "fullName": "Bunica Ana",
   "age": 80,
   "gender": 0,
