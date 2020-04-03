@@ -2,6 +2,7 @@
 
 ### Get current user profile info
 * GET /api/profile
+* returns 204NoContent if the authenticated user has not filled in his profile information
 
 ### Get list of people in authenticated user's care
 * GET /api/profile/family
