@@ -10,7 +10,7 @@
 ### Get profile info of specific person in care
 * GET /api/user/{id}
 * `{id}` can be omitted and then you'll get the authenticated user profile
-* if `{id}` is provided, then it's an id you get from a previous call to `GET /api/user/dependent`
+* if `{id}` is provided, then it's an id you get from a previous call to `GET /api/profile/family`
 
 ### Add or update authenticated user info
 
