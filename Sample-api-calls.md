@@ -64,7 +64,7 @@
 * POST body is a `json` object (any format)
 ### Save filled-in form for person in care
 * POST /api/Form?id={`id`}
-* `id` is the if you get from a previous call to `GET /api/user/dependent`
+* `id` is the if you get from a previous call to `GET /api/profile/family`
 * POST body is a `json` object (any format)
 
 
